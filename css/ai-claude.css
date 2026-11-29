@@ -331,7 +331,7 @@ body.menu-open { overflow: hidden; }
 
 #aeon-showcase { padding: 96px 24px 64px; }
 .sc-carousel { position: relative; max-width: 860px; margin: 0 auto 48px; padding: 0 56px; overflow: hidden; }
-.sc-carousel .sc-track { overflow: hidden; }
+.sc-viewport { overflow: hidden; }
 .sc-track { display: flex; transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); will-change: transform; }
 .sc-slide { flex: 0 0 100%; min-width: 100%; display: flex; justify-content: center; }
 .showcase-card-big {
@@ -344,6 +344,23 @@ body.menu-open { overflow: hidden; }
     background: var(--al-oat); display: flex; align-items: center; justify-content: center;
 }
 .showcase-card-big .sc-logo img { width: 38px; height: 38px; }
+.sc-roleplay .sc-logo img { width: 100%; height: 100%; border-radius: inherit; }
+.sc-model-art { display: block; margin: 20px auto 0; }
+.sc-model-poster {
+    display: block; width: 100%; height: auto;
+    border-radius: 8px;
+}
+.sc-model-specs {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 20px 0 0; padding: 12px 0;
+    border-block: 1px solid var(--al-border);
+}
+.sc-model-specs > div + div { border-inline-start: 1px solid var(--al-border); }
+.sc-model-specs dt { font-size: 0.85rem; color: var(--al-text2); }
+.sc-model-specs dd { margin: 0; font: 600 1.5rem var(--al-serif); color: var(--al-text); }
+@media (max-width: 600px) {
+    .showcase-card-big.sc-roleplay { padding-inline: 10px; }
+}
 .showcase-card-big h3 { font-family: var(--al-serif); font-size: 2rem; font-weight: 400; color: var(--al-text); margin-bottom: 12px; }
 .showcase-card-big .sc-badge {
     display: inline-block; padding: 4px 12px; border-radius: 999px;
